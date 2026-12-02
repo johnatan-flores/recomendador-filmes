@@ -15,7 +15,7 @@ from recomendador.models import (  # noqa: E402
     ItemKNNRecommender, PopularityRecommender, SVDRecommender,
 )
 
-REPO = "https://github.com/johnatantech/recomendador-filmes"
+REPO = "https://github.com/johnatan-flores/recomendador-filmes"
 K = 10
 MODELOS = {
     "Popularidade": {
